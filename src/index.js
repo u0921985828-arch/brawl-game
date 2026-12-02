@@ -1,20 +1,19 @@
 import Phaser from 'phaser';
 import { MenuScene } from './scenes/MenuScene.js';
-import { AvatarSelectScene } from './scenes/AvatarSelectScene.js';
-import { LobbyScene } from './scenes/LobbyScene.js';
-import { GameScene } from './scenes/GameScene.js';
 
 console.log('===== INICIANDO JUEGO =====');
 
 try {
   const config = {
     type: Phaser.AUTO,
-    width: 1200,
-    height: 800,
+    width: 1280,
+    height: 720,
     backgroundColor: '#000000',
     scale: {
       mode: Phaser.Scale.FIT,
       autoCenter: Phaser.Scale.CENTER_BOTH,
+      orientation: Phaser.Scale.Orientation.LANDSCAPE,
+      expandParent: true,
     },
     physics: {
       default: 'arcade',
@@ -23,7 +22,7 @@ try {
         debug: false,
       },
     },
-    scene: [MenuScene, AvatarSelectScene, LobbyScene, GameScene],
+    scene: [MenuScene],
   };
 
   console.log('Inicializando Phaser...');
