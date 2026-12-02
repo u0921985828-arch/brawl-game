@@ -2,49 +2,20 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <title>Brawl Game</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { width: 100%; height: 100%; }
         body {
-            font-family: Arial, sans-serif;
+            font-family: Arial;
             background: #1a1a2e;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
             overflow: hidden;
         }
-        #game { width: 100%; height: 100%; }
-        canvas { display: block; border: 3px solid #00d4ff; }
-        #loading {
-            position: fixed;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            color: #00d4ff;
-            font-size: 24px;
-            text-align: center;
-        }
+        canvas { display: block; }
     </style>
 </head>
 <body>
-    <div id="game"></div>
-    <div id="loading">Cargando Brawl Game...</div>
-    <script>
-        window.onerror = function(msg, url, lineNo, colNo, error) {
-            document.getElementById('loading').innerHTML = 'Error: ' + msg;
-            console.error('Error:', msg, error);
-            return false;
-        };
-        window.addEventListener('load', function() {
-            setTimeout(function() {
-                if (!window.PhaserGame) {
-                    document.getElementById('loading').innerHTML = 'Error cargando juego';
-                }
-            }, 3000);
-        });
-    </script>
     <script src="dist/bundle.js"></script>
 </body>
 </html>
