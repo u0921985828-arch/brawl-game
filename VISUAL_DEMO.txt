@@ -1,0 +1,233 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        BRAWL GAME - VISUAL DEMO                             ║
+║                                                                              ║
+║  Este documento muestra visualmente cómo se ve cada pantalla del juego      ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ PANTALLA 1: MENÚ PRINCIPAL (MenuScene)                                   ┃
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+
+                              🎮 BRAWL GAME 🎮
+                    ⚡ Acción arcade en tiempo real ⚡
+
+
+                              [  JUGAR  ]
+                            [  CRÉDITOS  ]
+
+
+
+                      Hecho con Phaser 3 | v1.0
+
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+                            ⬇️ Click en JUGAR
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ PANTALLA 2: SELECCIÓN DE AVATAR (AvatarSelectScene)                      ┃
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+
+                        ELIGE TU AVATAR
+
+
+    ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐
+    │      │      │      │      │      │      │      │
+    │  🔵  │      │  🔴  │      │  🟢  │      │  🟣  │
+    │      │      │      │      │      │      │      │
+    └──────┘      └──────┘      └──────┘      └──────┘
+      ✓ (hover)
+    Cyborg         Fire           Nature         Shadow
+                                
+
+                    [  CONTINUAR  ]  [← Volver]
+
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+                   ⬇️ Seleccionar avatar + Click CONTINUAR
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ PANTALLA 3: SALA DE ESPERA (LobbyScene)                                   ┃
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+
+                      ⚔️ SALA DE ESPERA ⚔️
+
+
+
+                           🔵 (4x mayor)
+
+
+
+                            CYBORG
+
+                       ❤️  Salud: 100
+                       ⚡  Velocidad: 300
+                       💥  Daño: 10
+
+                     Iniciando en 2...
+
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+           ⬇️ Countdown automático (3 segundos) + Transición
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ PANTALLA 4: JUEGO PRINCIPAL (GameScene)                                   ┃
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+
+🏠 MENÚ        CYBORG                                    Score: 150
+⏸ PAUSA       Health: 85/100                             Enemies: 3
+              ⚡ Velocidad: 300
+
+
+    ┌────────────────────────────────────────────────────────┐
+    │                    MAPA DE JUEGO                       │
+    │                                                        │
+    │       🔴              🔴                              │
+    │                                                        │
+    │                      🔵                               │
+    │                                                        │
+    │            💥 (Proyectiles)                          │
+    │                     🔴                                │
+    │                                                        │
+    │                                                        │
+    └────────────────────────────────────────────────────────┘
+
+Interacciones:
+- Flechas: Movimiento (↑ ↓ ← →)
+- Ratón: Apuntar
+- Click: Disparar
+- 🏠 MENÚ: Volver a MenuScene
+- ⏸ PAUSA: Pausa/Reanuda
+
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                           ESTADOS DEL JUEGO                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+NORMAL (Jugando)
+├─ Movimiento activo
+├─ Disparos funcionan
+├─ Enemigos atacan
+└─ Score se actualiza
+
+
+PAUSA
+├─ Juego detenido
+├─ UI muestra "PAUSA" en centro
+├─ Botón cambia a "▶ REANUDAR"
+└─ Click pausa nuevamente para reanudar
+
+
+GAME OVER
+├─ Salud llega a 0
+├─ Muestra "GAME OVER" + Score final
+├─ Click MENÚ para volver inicio
+└─ O Click JUGAR para nuevo intento
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          NAVEGACIÓN ENTRE ESCENAS                           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+    MenuScene
+        ↓ (Click JUGAR)
+    AvatarSelectScene
+        ├─ Click avatar ← VOLVER → Vuelve a MenuScene
+        ↓ (Click CONTINUAR)
+    LobbyScene
+        ↓ (Countdown finaliza)
+    GameScene
+        ├─ Click MENÚ → MenuScene
+        ├─ Click PAUSA → Pausa UI
+        └─ Game Over → Click MENÚ → MenuScene
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         CARACTERÍSTICAS VISUALES                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+COLORES PRINCIPALES:
+├─ Fondo: #0f0f1e (Negro azulado oscuro)
+├─ Principal: #00d4ff (Cian brillante)
+├─ Secundario: #ff006e (Rosa)
+└─ Acentos: Blanco (#ffffff)
+
+AVATARES:
+├─ 🔵 Cyborg:  #00d4ff (Cian)
+├─ 🔴 Fire:    #ff0000 (Rojo)
+├─ 🟢 Nature:  #00ff00 (Verde)
+└─ 🟣 Shadow:  #9d00ff (Púrpura)
+
+EFECTOS:
+├─ Hover: Cambio de color + escala
+├─ Transiciones: Suaves entre escenas
+├─ Animaciones: Entrada de UI
+└─ Feedback: Cambio de botones al interactuar
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                           FLUJO DE JUGABILIDAD                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+1. INICIO
+   └─ Usuario ve MenuScene
+   
+2. TRANSICIÓN A AVATAR
+   └─ Click JUGAR
+   └─ Aparece AvatarSelectScene
+   
+3. SELECCIONAR AVATAR
+   └─ Usuario elige 1 de 4 avatares
+   └─ Click CONTINUAR
+   
+4. PREPARACIÓN
+   └─ Se muestra LobbyScene
+   └─ Countdown automático (3 seg)
+   
+5. GAMEPLAY
+   └─ Se inicia GameScene
+   └─ Juego activo
+   └─ Enemigos aparecen
+   
+6. DURANTE EL JUEGO
+   ├─ Usuario dispara: Click ratón
+   ├─ Usuario se mueve: Flechas
+   ├─ Usuario pausa: Click ⏸ PAUSA
+   └─ Usuario vuelve: Click 🏠 MENÚ
+   
+7. FIN DEL JUEGO (Salud = 0)
+   ├─ Se muestra "GAME OVER"
+   ├─ Se muestra Score final
+   └─ Espera input para volver
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                              DATOS PERSISTENTES                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Datos que viajan entre escenas:
+
+AvatarSelectScene → LobbyScene:
+├─ selectedAvatar: "Cyborg" / "Fire" / "Nature" / "Shadow"
+└─ avatarKey: "avatar_cyan" / "avatar_red" / "avatar_green" / "avatar_purple"
+
+LobbyScene → GameScene:
+├─ selectedAvatar: Nombre del avatar
+└─ avatarKey: Clave para cargar sprite
+
+En GameScene:
+├─ Se usa avatarKey para cargar sprite del jugador
+├─ Se muestra selectedAvatar en UI
+└─ Color del jugador depende del avatarKey
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                        ✅ TODO COMPLETAMENTE FUNCIONAL
+═══════════════════════════════════════════════════════════════════════════════
+
+¡Tu juego está listo para jugar y personalizar! 🎮✨
+
