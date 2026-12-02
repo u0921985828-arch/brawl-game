@@ -28,6 +28,9 @@
 <body>
     <script>
         console.log('Loading game...');
+    </script>
+    <script>
+        // Phaser debe estar disponible ANTES del bundle
         window.addEventListener('error', (e) => {
             console.error('Error:', e.message, e.filename, e.lineno);
         });
@@ -35,6 +38,7 @@
             console.error('Unhandled rejection:', e.reason);
         });
     </script>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.global.js"></script>
     <script src="dist/bundle.js"></script>
 </body>
 </html>

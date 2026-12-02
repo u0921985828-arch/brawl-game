@@ -1,7 +1,9 @@
-export class MenuScene extends Phaser.Scene {
-  constructor() {
-    super({ key: 'MenuScene' });
-  }
+// Phaser viene como global desde CDN
+export function createMenuScene() {
+  return class MenuScene extends window.Phaser.Scene {
+    constructor() {
+      super({ key: 'MenuScene' });
+    }
 
   create() {
     console.log('MenuScene.create() START');
@@ -30,5 +32,6 @@ export class MenuScene extends Phaser.Scene {
     }
 
     console.log('MenuScene.create() END');
-  }
+    }
+  };
 }
