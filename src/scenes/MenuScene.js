@@ -4,50 +4,31 @@ export class MenuScene extends Phaser.Scene {
   }
 
   create() {
-    console.log('MenuScene.create() iniciado');
+    console.log('MenuScene.create() START');
 
-    this.cameras.main.setBackgroundColor('#0a0a14');
+    try {
+      this.cameras.main.setBackgroundColor('#1a1a2e');
+      console.log('Background set');
 
-    // Título
-    this.add.text(600, 100, 'BRAWL GAME', {
-      font: 'bold 80px Arial',
-      fill: '#00ffff',
-      align: 'center',
-    }).setOrigin(0.5);
+      this.add.text(640, 50, 'BRAWL GAME', {
+        font: '64px Arial',
+        fill: '#00ffff',
+      }).setOrigin(0.5);
+      console.log('Title added');
 
-    // Subtítulo
-    this.add.text(600, 200, 'ACCIÓN · ARENA · BATALLA', {
-      font: 'bold 24px Arial',
-      fill: '#ff006e',
-      align: 'center',
-    }).setOrigin(0.5);
+      const btn = this.add.rectangle(640, 360, 200, 60, 0x00ff00);
+      console.log('Button added:', btn);
 
-    // Botón Play
-    const playButton = this.add.rectangle(600, 400, 300, 80, 0x00d4ff)
-      .setInteractive({ useHandCursor: true })
-      .on('pointerover', () => {
-        playButton.setFillStyle(0x00ffff);
-      })
-      .on('pointerout', () => {
-        playButton.setFillStyle(0x00d4ff);
-      })
-      .on('pointerdown', () => {
-        console.log('Play presionado');
-        this.scene.start('AvatarSelectScene');
-      });
+      this.add.text(640, 360, 'PLAY', {
+        font: '32px Arial',
+        fill: '#000000',
+      }).setOrigin(0.5);
+      console.log('Button text added');
 
-    this.add.text(600, 400, 'JUGAR AHORA', {
-      font: 'bold 32px Arial',
-      fill: '#0a0a14',
-      align: 'center',
-    }).setOrigin(0.5);
+    } catch (e) {
+      console.error('Error in MenuScene:', e.message, e.stack);
+    }
 
-    this.add.text(600, 750, 'v1.0', {
-      font: '14px Arial',
-      fill: '#666',
-      align: 'center',
-    }).setOrigin(0.5);
-
-    console.log('MenuScene.create() completado');
+    console.log('MenuScene.create() END');
   }
 }
