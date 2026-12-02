@@ -17,7 +17,7 @@ export class MenuScene extends Phaser.Scene {
 
     // Título con fuente moderna
     this.add.text(600, 80, 'BRAWL GAME', {
-      font: 'bold 90px Orbitron',
+      font: 'bold 90px Arial',
       fill: '#00ffff',
       align: 'center',
       stroke: '#0066ff',
@@ -26,7 +26,7 @@ export class MenuScene extends Phaser.Scene {
 
     // Subtítulo moderno
     this.add.text(600, 190, 'ACCIÓN · ARENA · BATALLA', {
-      font: 'bold 20px Poppins',
+      font: 'bold 20px Arial',
       fill: '#ff006e',
       align: 'center',
     }).setOrigin(0.5);
@@ -47,14 +47,14 @@ export class MenuScene extends Phaser.Scene {
       });
 
     this.add.text(600, 400, 'JUGAR AHORA', {
-      font: 'bold 32px Poppins',
+      font: 'bold 32px Arial',
       fill: '#0a0a14',
       align: 'center',
     }).setOrigin(0.5);
 
     // Info abajo minimalista
     this.add.text(600, 750, 'v1.0', {
-      font: '12px Poppins',
+      font: '12px Arial',
       fill: '#666',
       align: 'center',
     }).setOrigin(0.5);
