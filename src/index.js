@@ -6,13 +6,13 @@ import { GameScene } from './scenes/GameScene.js';
 
 const config = {
   type: Phaser.AUTO,
-  width: window.innerWidth,
-  height: window.innerHeight,
+  width: 1200,
+  height: 800,
   backgroundColor: '#0f0f1e',
   scale: {
-    mode: Phaser.Scale.FIT,
+    mode: Phaser.Scale.RESIZE,
     autoCenter: Phaser.Scale.CENTER_BOTH,
-    orientation: Phaser.Scale.Orientation.LANDSCAPE,
+    fullscreenTarget: 'parent',
   },
   physics: {
     default: 'arcade',
@@ -22,11 +22,10 @@ const config = {
     },
   },
   scene: [MenuScene, AvatarSelectScene, LobbyScene, GameScene],
+  render: {
+    pixelArt: false,
+    antialias: true,
+  },
 };
 
 const game = new Phaser.Game(config);
-
-// Redimensionar al cambiar ventana
-window.addEventListener('resize', () => {
-  game.scale.resize(window.innerWidth, window.innerHeight);
-});
