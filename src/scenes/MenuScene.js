@@ -4,33 +4,39 @@ export class MenuScene extends Phaser.Scene {
   }
 
   create() {
-    this.cameras.main.setBackgroundColor('#0f0f1e');
+    this.cameras.main.setBackgroundColor('#0a0a14');
 
-    // Fondo degradado
+    // Fondo con gradiente visual
     const graphics = this.add.graphics();
-    graphics.fillStyle(0x1a1a2e, 1);
+    graphics.fillStyle(0x0f1629, 1);
     graphics.fillRect(0, 0, 1200, 800);
 
-    // Título
-    this.add.text(600, 100, 'BRAWL GAME', {
-      font: 'bold 80px Arial',
-      fill: '#00d4ff',
+    // Línea decorativa arriba
+    graphics.lineStyle(3, 0x00d4ff, 0.5);
+    graphics.lineBetween(0, 60, 1200, 60);
+
+    // Título con fuente moderna
+    this.add.text(600, 80, 'BRAWL GAME', {
+      font: 'bold 90px Orbitron',
+      fill: '#00ffff',
       align: 'center',
+      stroke: '#0066ff',
+      strokeThickness: 3,
     }).setOrigin(0.5);
 
-    // Subtítulo
-    this.add.text(600, 200, '⚡ Acción arcade en tiempo real ⚡', {
-      font: '24px Arial',
+    // Subtítulo moderno
+    this.add.text(600, 190, 'ACCIÓN · ARENA · BATALLA', {
+      font: 'bold 20px Poppins',
       fill: '#ff006e',
       align: 'center',
     }).setOrigin(0.5);
 
-    // Botón Play
-    const playButton = this.add.rectangle(600, 450, 250, 70, 0x00d4ff)
+    // Botón Play (mejorado)
+    const playButton = this.add.rectangle(600, 400, 280, 80, 0x00d4ff)
       .setInteractive({ useHandCursor: true })
       .on('pointerover', () => {
         playButton.setFillStyle(0x00ffff);
-        playButton.setScale(1.05);
+        playButton.setScale(1.1);
       })
       .on('pointerout', () => {
         playButton.setFillStyle(0x00d4ff);
@@ -40,33 +46,15 @@ export class MenuScene extends Phaser.Scene {
         this.scene.start('AvatarSelectScene');
       });
 
-    this.add.text(600, 450, 'JUGAR', {
-      font: 'bold 36px Arial',
-      fill: '#0f0f1e',
+    this.add.text(600, 400, 'JUGAR AHORA', {
+      font: 'bold 32px Poppins',
+      fill: '#0a0a14',
       align: 'center',
     }).setOrigin(0.5);
 
-    // Botón Créditos
-    const creditsButton = this.add.rectangle(600, 570, 250, 70, 0xff006e)
-      .setInteractive({ useHandCursor: true })
-      .on('pointerover', () => {
-        creditsButton.setFillStyle(0xff1493);
-        creditsButton.setScale(1.05);
-      })
-      .on('pointerout', () => {
-        creditsButton.setFillStyle(0xff006e);
-        creditsButton.setScale(1);
-      });
-
-    this.add.text(600, 570, 'CRÉDITOS', {
-      font: 'bold 36px Arial',
-      fill: '#fff',
-      align: 'center',
-    }).setOrigin(0.5);
-
-    // Info abajo
-    this.add.text(600, 750, 'Hecho con Phaser 3 | v1.0', {
-      font: '14px Arial',
+    // Info abajo minimalista
+    this.add.text(600, 750, 'v1.0', {
+      font: '12px Poppins',
       fill: '#666',
       align: 'center',
     }).setOrigin(0.5);
