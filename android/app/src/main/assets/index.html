@@ -26,6 +26,15 @@
     </style>
 </head>
 <body>
+    <script>
+        console.log('Loading game...');
+        window.addEventListener('error', (e) => {
+            console.error('Error:', e.message, e.filename, e.lineno);
+        });
+        window.addEventListener('unhandledrejection', (e) => {
+            console.error('Unhandled rejection:', e.reason);
+        });
+    </script>
     <script src="dist/bundle.js"></script>
 </body>
 </html>
