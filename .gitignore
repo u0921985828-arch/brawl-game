@@ -9,3 +9,4 @@ android/gradlew
 android/gradlew.bat
 android/.gradle/
 android/local.properties
+android/app/src/main/assets/dist/
